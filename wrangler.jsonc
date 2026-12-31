@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "absolute-zero-space-chat",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-23",
+  "workers_dev": true,
+  "vars": {
+    "SPACE_CHAT_ALLOWED_ORIGINS": "https://goodman-nga.github.io"
+  },
+  "ai": {
+    "binding": "AI"
+  }
+}
